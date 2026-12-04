@@ -15,6 +15,10 @@
     {
       "dependencyDashboardApproval": false,
       "matchUpdateTypes": ["major"]
+    },
+    {
+      "groupName": "stylelint",
+      "matchPackageNames": ["/stylelint/"]
     }
   ],
   "labels": [
