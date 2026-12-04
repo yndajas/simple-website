@@ -28,6 +28,10 @@ h1 {
   text-align: center;
 }
 
+header nav {
+  display: flex;
+}
+
 section {
   margin-top: var(--spacing-standard);
   margin-bottom: var(--spacing-standard);

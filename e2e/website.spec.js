@@ -25,3 +25,19 @@ test("writing page renders correctly", async ({ page }) => {
   await expect(page.locator("h2")).toHaveText(["Prose", "Poetry"]);
   await expect(page.locator("footer p")).toHaveCount(2);
 });
+
+test("other things page renders correctly", async ({ page }) => {
+  await page.goto("/other-things");
+
+  await expect(page).toHaveTitle("Other things - Ynda Jas (she/they)");
+  await expect(page.locator("h1")).toHaveText(
+    "Other things on this domain",
+  );
+  await expect(page.locator("main a")).toHaveText([
+    "colour colour colour",
+    "An interactive archive of my tweets.",
+    "wherewords",
+  ]);
+  await expect(page.locator("footer p")).toHaveCount(2);
+});
+
