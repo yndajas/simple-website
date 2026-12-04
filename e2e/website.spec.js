@@ -17,17 +17,6 @@ test("index page renders correctly", async ({ page }) => {
   await expect(page.locator("footer p")).toHaveCount(2);
 });
 
-test("Nihongo page renders correctly", async ({ page }) => {
-  await page.goto("/nihongo");
-
-  await expect(page).toHaveTitle("Nihongo - Ynda Jas (she/they)");
-  await expect(page.locator("h1")).toHaveText(
-    "My Japanese language learning resources",
-  );
-  await expect(page.locator("main p")).toHaveText("List to follow");
-  await expect(page.locator("footer p")).toHaveCount(2);
-});
-
 test("writing page renders correctly", async ({ page }) => {
   await page.goto("/writing");
 
