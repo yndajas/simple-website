@@ -43,7 +43,7 @@ do
   cat views/layout/pre.html "$VIEW_FILEPATH" views/layout/post.html > "_site/$FILENAME"
 
   if [ "$FILENAME" != 'index.html' ]; then
-    TITLE_PREFIX=$(echo "$FILENAME" | cut -c1 | tr a-z A-Z)$(echo "$FILENAME" | cut -c2- | sed -r 's/\..*//')
+    TITLE_PREFIX=$(echo "$FILENAME" | cut -c1 | tr a-z A-Z)$(echo "$FILENAME" | cut -c2- | sed -r -e 's/\..*//' -e 's/-/ /g')
 
     if [ "$(uname)" = 'Darwin' ]; then
       sed -r -i '' "s/(<title>)/\1$TITLE_PREFIX - /" "_site/$FILENAME"
