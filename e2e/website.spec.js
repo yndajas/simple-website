@@ -33,10 +33,11 @@ test("other things page renders correctly", async ({ page }) => {
   await expect(page.locator("h1")).toHaveText(
     "Other things on this domain",
   );
-  await expect(page.locator("main a")).toHaveText([
+  await expect(page.locator("main a:first-of-type")).toHaveText([
     "colour colour colour",
     "An interactive archive of my tweets.",
     "wherewords",
+    "Sexuality in a non-binary world",
   ]);
   await expect(page.locator("footer p")).toHaveCount(2);
 });
