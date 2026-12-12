@@ -35,8 +35,8 @@ test("other things page renders correctly", async ({ page }) => {
   );
   await expect(page.locator("main a:first-of-type")).toHaveText([
     "colour colour colour",
-    "An interactive archive of my tweets.",
     "wherewords",
+    "An interactive archive of my tweets.",
     "Sexuality in a non-binary world",
   ]);
   await expect(page.locator("footer p")).toHaveCount(2);
