@@ -1,7 +1,7 @@
 {
   "devDependencies": {
     "@playwright/test": "1.65.2",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "http-server": "14.1.1",
     "prettier": "3.10.2",
     "stylelint": "18.2.0",
